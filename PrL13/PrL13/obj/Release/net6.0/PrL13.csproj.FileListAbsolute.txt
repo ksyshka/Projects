@@ -1,0 +1,5 @@
+/Users/mac/C#/PrL13/PrL13/obj/Release/net6.0/PrL13.csproj.AssemblyReference.cache
+/Users/mac/C#/PrL13/PrL13/obj/Release/net6.0/PrL13.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/C#/PrL13/PrL13/obj/Release/net6.0/PrL13.AssemblyInfoInputs.cache
+/Users/mac/C#/PrL13/PrL13/obj/Release/net6.0/PrL13.AssemblyInfo.cs
+/Users/mac/C#/PrL13/PrL13/obj/Release/net6.0/PrL13.csproj.CoreCompileInputs.cache

@@ -1,0 +1,5 @@
+Name: apple, Color:green
+Name: banana, Color:yellow
+Name: lemon, Color:yellow, Vitamin C:10
+Name: orange, Color:orange, Vitamin C:10
+Name: pear, Color:yellow

@@ -1,0 +1,15 @@
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.csproj.AssemblyReference.cache
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.AssemblyInfoInputs.cache
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.AssemblyInfo.cs
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.csproj.CoreCompileInputs.cache
+/Users/mac/C#/PrL13/PrL13/bin/Debug/net6.0/PrL13
+/Users/mac/C#/PrL13/PrL13/bin/Debug/net6.0/PrL13.deps.json
+/Users/mac/C#/PrL13/PrL13/bin/Debug/net6.0/PrL13.runtimeconfig.json
+/Users/mac/C#/PrL13/PrL13/bin/Debug/net6.0/PrL13.dll
+/Users/mac/C#/PrL13/PrL13/bin/Debug/net6.0/PrL13.pdb
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.dll
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/refint/PrL13.dll
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.pdb
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/PrL13.genruntimeconfig.cache
+/Users/mac/C#/PrL13/PrL13/obj/Debug/net6.0/ref/PrL13.dll

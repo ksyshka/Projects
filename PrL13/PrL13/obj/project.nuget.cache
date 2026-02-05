@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "QuAa7CeZUO5ISy6+8tMxbdF5TdTrFHR20JJJ1dzpJd+lR2pOmtNAFZOi1oZBz7QU5kLdI14bygLksZjnEq8hzg==",
+  "success": true,
+  "projectFilePath": "/Users/mac/C#/PrL13/PrL13/PrL13.csproj",
+  "expectedPackageFiles": [
+    "/Users/mac/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/mac/.nuget/packages/microsoft.netcore.app.host.osx-x64/6.0.31/microsoft.netcore.app.host.osx-x64.6.0.31.nupkg.sha512",
+    "/Users/mac/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
