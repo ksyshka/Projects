@@ -1,0 +1,15 @@
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.csproj.AssemblyReference.cache
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.AssemblyInfoInputs.cache
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.AssemblyInfo.cs
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.csproj.CoreCompileInputs.cache
+/Users/mac/C#/MyFinalProject/MyFinalProject/bin/Debug/net7.0/MyFinalProject
+/Users/mac/C#/MyFinalProject/MyFinalProject/bin/Debug/net7.0/MyFinalProject.deps.json
+/Users/mac/C#/MyFinalProject/MyFinalProject/bin/Debug/net7.0/MyFinalProject.runtimeconfig.json
+/Users/mac/C#/MyFinalProject/MyFinalProject/bin/Debug/net7.0/MyFinalProject.dll
+/Users/mac/C#/MyFinalProject/MyFinalProject/bin/Debug/net7.0/MyFinalProject.pdb
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.dll
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/refint/MyFinalProject.dll
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.pdb
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/MyFinalProject.genruntimeconfig.cache
+/Users/mac/C#/MyFinalProject/MyFinalProject/obj/Debug/net7.0/ref/MyFinalProject.dll
